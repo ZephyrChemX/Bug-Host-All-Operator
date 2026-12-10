@@ -1,0 +1,253 @@
+---
+title: "untan"
+sumber: "untan.txt"
+kategori: Edukasi
+jumlah-host: 223
+tags:
+  - bughost
+  - edukasi
+  - ac-id
+---
+
+# Untan
+
+> [!info] Kategori: [[_Index|Edukasi]] · Total host unik: **223**
+
+## 📌 Catatan Asli
+
+- New Scanning Bug telkomsel 2020
+- Created Boychongzen aka Xroot
+
+## 🐛 Daftar BugHost
+
+### <a id="ac-id"></a>`ac.id` (223)
+
+- `7in1.untan.ac.id`
+- `agribisnis.untan.ac.id`
+- `agriman.untan.ac.id`
+- `americancorner.untan.ac.id`
+- `api.untan.ac.id`
+- `apotekkite.untan.ac.id`
+- `arch.untan.ac.id`
+- `artedu.untan.ac.id`
+- `bantuanstudi.untan.ac.id`
+- `bclc.untan.ac.id`
+- `bemfkip.untan.ac.id`
+- `biology.untan.ac.id`
+- `bkd.untan.ac.id`
+- `bkmi.untan.ac.id`
+- `bml.untan.ac.id`
+- `btp.untan.ac.id`
+- `cammane.untan.ac.id`
+- `chemistry.untan.ac.id`
+- `cintaquran.untan.ac.id`
+- `civil.untan.ac.id`
+- `comdev-outreaching.untan.ac.id`
+- `counseling.untan.ac.id`
+- `data.untan.ac.id`
+- `dendar.untan.ac.id`
+- `e-learning.untan.ac.id`
+- `e-office.untan.ac.id`
+- `earlyedu.untan.ac.id`
+- `ecoedu.untan.ac.id`
+- `edu.untan.ac.id`
+- `eduadm.untan.ac.id`
+- `edutech.untan.ac.id`
+- `englishedu.untan.ac.id`
+- `enviro.untan.ac.id`
+- `evaluasi.untan.ac.id`
+- `fahutan.untan.ac.id`
+- `faperta.untan.ac.id`
+- `fe.untan.ac.id`
+- `feb.untan.ac.id`
+- `fisip.untan.ac.id`
+- `fkip.untan.ac.id`
+- `forpimpas2018.untan.ac.id`
+- `fortei2015.untan.ac.id`
+- `ftp.untan.ac.id`
+- `gabus.untan.ac.id`
+- `geografi.untan.ac.id`
+- `geophysics.untan.ac.id`
+- `govern.untan.ac.id`
+- `helpdesk.untan.ac.id`
+- `himapgpaudfkip.untan.ac.id`
+- `himapgsdfkip.untan.ac.id`
+- `himbasifkip.untan.ac.id`
+- `himbiofkip.untan.ac.id`
+- `himdikafkip.untan.ac.id`
+- `himmatfkip.untan.ac.id`
+- `himparkafkip.untan.ac.id`
+- `historyedu.untan.ac.id`
+- `hmbmfkip.untan.ac.id`
+- `hmpffkip.untan.ac.id`
+- `hmsifmipa.untan.ac.id`
+- `horti.untan.ac.id`
+- `htl.untan.ac.id`
+- `hukum.untan.ac.id`
+- `hukum1.untan.ac.id`
+- `hydrogen.untan.ac.id`
+- `ibt.untan.ac.id`
+- `ice.untan.ac.id`
+- `iceb.untan.ac.id`
+- `icodse2019.untan.ac.id`
+- `idb7in1-elearning.untan.ac.id`
+- `ie.untan.ac.id`
+- `iec.untan.ac.id`
+- `iicma.untan.ac.id`
+- `ika.untan.ac.id`
+- `ilmuolahraga.untan.ac.id`
+- `indoedu.untan.ac.id`
+- `industri.untan.ac.id`
+- `informatika.untan.ac.id`
+- `internasional.untan.ac.id`
+- `international.untan.ac.id`
+- `invent.untan.ac.id`
+- `ipfisip.untan.ac.id`
+- `jurmafis.untan.ac.id`
+- `jurnal.untan.ac.id`
+- `jurnalfisika.untan.ac.id`
+- `kabar.untan.ac.id`
+- `kakap.untan.ac.id`
+- `kbmb.untan.ac.id`
+- `kedaiperancis.untan.ac.id`
+- `kedokteran.untan.ac.id`
+- `kemahasiswaan.untan.ac.id`
+- `kepegawaian.untan.ac.id`
+- `kerapu.untan.ac.id`
+- `kerjasama.untan.ac.id`
+- `keuangan.untan.ac.id`
+- `kknkebangsaan.untan.ac.id`
+- `kkntematik.untan.ac.id`
+- `klinikpratama.untan.ac.id`
+- `kobi-icon2019.untan.ac.id`
+- `laporan-pmb.untan.ac.id`
+- `law.untan.ac.id`
+- `ldsiattarbawi.untan.ac.id`
+- `lemlit.untan.ac.id`
+- `librarydip.untan.ac.id`
+- `lp3m.untan.ac.id`
+- `lpkm.untan.ac.id`
+- `lppkm.untan.ac.id`
+- `lpse.untan.ac.id`
+- `ma.untan.ac.id`
+- `magisterelektro.untan.ac.id`
+- `magistersipil.untan.ac.id`
+- `management.untan.ac.id`
+- `marine.untan.ac.id`
+- `marines.untan.ac.id`
+- `marinescience.untan.ac.id`
+- `masprog-ele.untan.ac.id`
+- `mathedu.untan.ac.id`
+- `me.untan.ac.id`
+- `medicine.untan.ac.id`
+- `mikrotikacademy.untan.ac.id`
+- `mil.untan.ac.id`
+- `mining.untan.ac.id`
+- `mipa.untan.ac.id`
+- `neela.untan.ac.id`
+- `nudc.untan.ac.id`
+- `nurse.untan.ac.id`
+- `nustor.untan.ac.id`
+- `ocs.untan.ac.id`
+- `onmipa.untan.ac.id`
+- `ortu.untan.ac.id`
+- `pasarkite.untan.ac.id`
+- `pascasarjana.untan.ac.id`
+- `pascasarjanafe.untan.ac.id`
+- `pascasarjanafisip.untan.ac.id`
+- `pddikti.untan.ac.id`
+- `pdpt.untan.ac.id`
+- `pearson.untan.ac.id`
+- `perpustakaan.untan.ac.id`
+- `pertambangan.untan.ac.id`
+- `pertanian.untan.ac.id`
+- `phyedu.untan.ac.id`
+- `physics.untan.ac.id`
+- `pips.untan.ac.id`
+- `pipt.untan.ac.id`
+- `politics.untan.ac.id`
+- `ppm.untan.ac.id`
+- `presensi.untan.ac.id`
+- `primedu.untan.ac.id`
+- `ps-itp.untan.ac.id`
+- `ptetc.untan.ac.id`
+- `pustakafisip.untan.ac.id`
+- `pwk.untan.ac.id`
+- `qulhaq.untan.ac.id`
+- `repository.untan.ac.id`
+- `s2be.untan.ac.id`
+- `s2hukum.untan.ac.id`
+- `s2pbi.untan.ac.id`
+- `sahabatquran.untan.ac.id`
+- `sbmptn.untan.ac.id`
+- `scmb.untan.ac.id`
+- `sdm.untan.ac.id`
+- `service.untan.ac.id`
+- `siakad.untan.ac.id`
+- `sikesma.untan.ac.id`
+- `silap.untan.ac.id`
+- `simalum.untan.ac.id`
+- `simkatmawa.untan.ac.id`
+- `simlppm.untan.ac.id`
+- `siskom.untan.ac.id`
+- `sister.untan.ac.id`
+- `skm.untan.ac.id`
+- `snmptn.untan.ac.id`
+- `socedu.untan.ac.id`
+- `spota.untan.ac.id`
+- `stat.untan.ac.id`
+- `teacher.untan.ac.id`
+- `teknik.untan.ac.id`
+- `teknikkelautan.untan.ac.id`
+- `teknikmesin.untan.ac.id`
+- `tekniksipil.untan.ac.id`
+- `thamrinusman.untan.ac.id`
+- `tik.untan.ac.id`
+- `toman.untan.ac.id`
+- `tracerstudy.untan.ac.id`
+- `uptbahasa.untan.ac.id`
+- `webmail.untan.ac.id`
+- `website.untan.ac.id`
+- `wr3.untan.ac.id`
+- `akreditasi.jurnal.untan.ac.id`
+- `alumni.kedokteran.untan.ac.id`
+- `biodata.fkip.untan.ac.id`
+- `chem.edu.untan.ac.id`
+- `dosen.siakad.untan.ac.id`
+- `halosenat.teknik.untan.ac.id`
+- `ikom.fisip.untan.ac.id`
+- `insentif.keuangan.untan.ac.id`
+- `insentif.teknik.untan.ac.id`
+- `kerjasama.keuangan.untan.ac.id`
+- `kursus.tik.untan.ac.id`
+- `mahasiswa.presensi.untan.ac.id`
+- `mahasiswa.siakad.untan.ac.id`
+- `mail.informatika.untan.ac.id`
+- `piutang.keuangan.untan.ac.id`
+- `pkimia.fkip.untan.ac.id`
+- `s1math.fmipa.untan.ac.id`
+- `sa.teknik.untan.ac.id`
+- `seminar.pipt.untan.ac.id`
+- `simanta.fkip.untan.ac.id`
+- `sipmalun.international.untan.ac.id`
+- `sp.teknik.untan.ac.id`
+- `ukt.keuangan.untan.ac.id`
+- `unitpembelajaran.fkip.untan.ac.id`
+- `www.fahutan.untan.ac.id`
+- `www.fe.untan.ac.id`
+- `www.feb.untan.ac.id`
+- `www.hukum.untan.ac.id`
+- `www.kedokteran.untan.ac.id`
+- `www.pertanian.untan.ac.id`
+- `www.pipt.untan.ac.id`
+- `www.ppid.untan.ac.id`
+- `www.siskom.untan.ac.id`
+- `www.website.untan.ac.id`
+- `www.bem.fmipa.untan.ac.id`
+- `www.ikom.fisip.untan.ac.id`
+
+> [!tip] Subdomain populer: `7in1, agribisnis, agriman, akreditasi, alumni, americancorner, api, apotekkite, arch, artedu, bantuanstudi, bclc, bemfkip, biodata, biology, bkd, bkmi, bml, btp, cammane, chem, chemistry, cintaquran, civil, comdev-outreaching, counseling, data, dendar, dosen, e-learning, e-office, earlyedu, ecoedu, edu, eduadm, edutech, englishedu, enviro, evaluasi, fahutan …(+169)`
+
+## 🔙 Kembali
+
+- [[_Index|⬑ Indeks Lengkap]]

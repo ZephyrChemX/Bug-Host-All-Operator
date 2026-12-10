@@ -1,0 +1,238 @@
+---
+title: "ooredoo"
+sumber: "ooredoo.txt"
+kategori: Operator - Luar Negeri
+jumlah-host: 208
+tags:
+  - bughost
+  - operator/luar/negeri
+  - indosatooredoo-com
+---
+
+# Ooredoo
+
+> [!info] Kategori: [[_Index|Operator - Luar Negeri]] · Total host unik: **208**
+
+## 📌 Catatan Asli
+
+- New Scanning Bug Ooredoo 2019
+- Created By Boychongzen aka Xroot
+
+## 🐛 Daftar BugHost
+
+### <a id="indosatooredoo-com"></a>`indosatooredoo.com` (208)
+
+- `123.indosatooredoo.com`
+- `3g.indosatooredoo.com`
+- `4g.indosatooredoo.com`
+- `4gplus.indosatooredoo.com`
+- `address.indosatooredoo.com`
+- `ads.indosatooredoo.com`
+- `amazon.indosatooredoo.com`
+- `api.indosatooredoo.com`
+- `apidev.indosatooredoo.com`
+- `apigw.indosatooredoo.com`
+- `apps.indosatooredoo.com`
+- `appslauncher.indosatooredoo.com`
+- `appsorientasi.indosatooredoo.com`
+- `archive.indosatooredoo.com`
+- `arena.indosatooredoo.com`
+- `asik.indosatooredoo.com`
+- `assets.indosatooredoo.com`
+- `atm.indosatooredoo.com`
+- `autodiscover.indosatooredoo.com`
+- `b2bmonitoring.indosatooredoo.com`
+- `booking.indosatooredoo.com`
+- `bookingan.indosatooredoo.com`
+- `bro.indosatooredoo.com`
+- `careers.indosatooredoo.com`
+- `catalist-web.indosatooredoo.com`
+- `collab-edge.indosatooredoo.com`
+- `companyvisit.indosatooredoo.com`
+- `coverage.indosatooredoo.com`
+- `ctooffice.indosatooredoo.com`
+- `dev-fiori.indosatooredoo.com`
+- `digioffice.indosatooredoo.com`
+- `digital.indosatooredoo.com`
+- `digitaloffice.indosatooredoo.com`
+- `dnd.indosatooredoo.com`
+- `doctorno.indosatooredoo.com`
+- `dompetku.indosatooredoo.com`
+- `emagic1.indosatooredoo.com`
+- `employee.indosatooredoo.com`
+- `epmis.indosatooredoo.com`
+- `eproc.indosatooredoo.com`
+- `eprocptlqa.indosatooredoo.com`
+- `eprocsrm.indosatooredoo.com`
+- `eprocwdqa.indosatooredoo.com`
+- `freedata.indosatooredoo.com`
+- `geotagging.indosatooredoo.com`
+- `gtdompetku.indosatooredoo.com`
+- `happybirthday.indosatooredoo.com`
+- `i-care.indosatooredoo.com`
+- `iaas.indosatooredoo.com`
+- `icare.indosatooredoo.com`
+- `icity.indosatooredoo.com`
+- `idm.indosatooredoo.com`
+- `iklan.indosatooredoo.com`
+- `ilp.indosatooredoo.com`
+- `imusik.indosatooredoo.com`
+- `incloud.indosatooredoo.com`
+- `indobeats.indosatooredoo.com`
+- `innovation.indosatooredoo.com`
+- `instant.indosatooredoo.com`
+- `internet.indosatooredoo.com`
+- `interscan.indosatooredoo.com`
+- `interscan1.indosatooredoo.com`
+- `iocmobile.indosatooredoo.com`
+- `ipm.indosatooredoo.com`
+- `iring.indosatooredoo.com`
+- `isatjkt-fe03.indosatooredoo.com`
+- `isatkp-ms01.indosatooredoo.com`
+- `isatkp-ms02.indosatooredoo.com`
+- `isattp-vcse-01.indosatooredoo.com`
+- `isattp-vcse-02.indosatooredoo.com`
+- `ischool.indosatooredoo.com`
+- `isipulsa.indosatooredoo.com`
+- `isr.indosatooredoo.com`
+- `istc.indosatooredoo.com`
+- `iwic.indosatooredoo.com`
+- `iwork.indosatooredoo.com`
+- `jkt-ocsedge.indosatooredoo.com`
+- `jkt-webconf.indosatooredoo.com`
+- `lte-project.indosatooredoo.com`
+- `lyncdiscover.indosatooredoo.com`
+- `m-iring.indosatooredoo.com`
+- `m.indosatooredoo.com`
+- `m2m.indosatooredoo.com`
+- `mail.indosatooredoo.com`
+- `mainmain.indosatooredoo.com`
+- `mcfly.indosatooredoo.com`
+- `mhealth.indosatooredoo.com`
+- `mms.indosatooredoo.com`
+- `mobile.indosatooredoo.com`
+- `mobile2.indosatooredoo.com`
+- `mobileagent.indosatooredoo.com`
+- `mobilecrm.indosatooredoo.com`
+- `mobiledev.indosatooredoo.com`
+- `mobo.indosatooredoo.com`
+- `mobodev.indosatooredoo.com`
+- `mta1.indosatooredoo.com`
+- `mta2.indosatooredoo.com`
+- `mta3.indosatooredoo.com`
+- `mta4.indosatooredoo.com`
+- `mta5.indosatooredoo.com`
+- `mta6.indosatooredoo.com`
+- `mta7.indosatooredoo.com`
+- `my-bo.indosatooredoo.com`
+- `my-bpc.indosatooredoo.com`
+- `my-info.indosatooredoo.com`
+- `my-pcm.indosatooredoo.com`
+- `my.indosatooredoo.com`
+- `mybizportal.indosatooredoo.com`
+- `mycare.indosatooredoo.com`
+- `mycorporatepay.indosatooredoo.com`
+- `myecc.indosatooredoo.com`
+- `myfiori.indosatooredoo.com`
+- `myforum.indosatooredoo.com`
+- `myim3.indosatooredoo.com`
+- `myinfo.indosatooredoo.com`
+- `myinfoptlqa.indosatooredoo.com`
+- `mylearning.indosatooredoo.com`
+- `myretail.indosatooredoo.com`
+- `n2.indosatooredoo.com`
+- `nakula.indosatooredoo.com`
+- `netsafe.indosatooredoo.com`
+- `new-superinternet.indosatooredoo.com`
+- `newinstant.indosatooredoo.com`
+- `newmycare.indosatooredoo.com`
+- `niometrics.indosatooredoo.com`
+- `noproxy.indosatooredoo.com`
+- `notfound.indosatooredoo.com`
+- `ns2.indosatooredoo.com`
+- `ns4.indosatooredoo.com`
+- `ns5.indosatooredoo.com`
+- `oag-test.indosatooredoo.com`
+- `oag.indosatooredoo.com`
+- `old.indosatooredoo.com`
+- `on-line.indosatooredoo.com`
+- `otp.indosatooredoo.com`
+- `owamobile.indosatooredoo.com`
+- `payment.indosatooredoo.com`
+- `pintar.indosatooredoo.com`
+- `poinsenyum.indosatooredoo.com`
+- `pop3.indosatooredoo.com`
+- `ppm.indosatooredoo.com`
+- `ppmdb.indosatooredoo.com`
+- `proposalonline.indosatooredoo.com`
+- `qas-fiori.indosatooredoo.com`
+- `ragunanzoo.indosatooredoo.com`
+- `ransharing.indosatooredoo.com`
+- `sadewa.indosatooredoo.com`
+- `scorpion.indosatooredoo.com`
+- `sdp.indosatooredoo.com`
+- `securemail.indosatooredoo.com`
+- `securevpn.indosatooredoo.com`
+- `singapore.indosatooredoo.com`
+- `sis.indosatooredoo.com`
+- `smartlock.indosatooredoo.com`
+- `solution.indosatooredoo.com`
+- `speedtest.indosatooredoo.com`
+- `speedtest3.indosatooredoo.com`
+- `srmprd.indosatooredoo.com`
+- `sse.indosatooredoo.com`
+- `superinternet.indosatooredoo.com`
+- `surabayazoo.indosatooredoo.com`
+- `testmobileagent.indosatooredoo.com`
+- `tims.indosatooredoo.com`
+- `topup.indosatooredoo.com`
+- `tpts.indosatooredoo.com`
+- `uateproc.indosatooredoo.com`
+- `uatmyinfo.indosatooredoo.com`
+- `vanitynumber.indosatooredoo.com`
+- `vendor.indosatooredoo.com`
+- `vendorpassword.indosatooredoo.com`
+- `video.indosatooredoo.com`
+- `voce.indosatooredoo.com`
+- `vpn.indosatooredoo.com`
+- `wac.indosatooredoo.com`
+- `webconsole.indosatooredoo.com`
+- `webmail.indosatooredoo.com`
+- `www.indosatooredoo.com`
+- `www2.indosatooredoo.com`
+- `www3.indosatooredoo.com`
+- `wwww.indosatooredoo.com`
+- `xpjimsva01.indosatooredoo.com`
+- `xptimsva01.indosatooredoo.com`
+- `admin.incloud.indosatooredoo.com`
+- `amqp.incloud.indosatooredoo.com`
+- `api.incloud.indosatooredoo.com`
+- `api.youtube-test.indosatooredoo.com`
+- `api.youtube.indosatooredoo.com`
+- `auth.incloud.indosatooredoo.com`
+- `digitaloffice.admin.indosatooredoo.com`
+- `digitaloffice.sdr.indosatooredoo.com`
+- `digitaloffice.smr.indosatooredoo.com`
+- `digitaloffice.svr.indosatooredoo.com`
+- `kibana.incloud.indosatooredoo.com`
+- `m.i-care.indosatooredoo.com`
+- `m.instant.indosatooredoo.com`
+- `m.mycare.indosatooredoo.com`
+- `mail.innovation.indosatooredoo.com`
+- `mx.interscan.indosatooredoo.com`
+- `opsview.incloud.indosatooredoo.com`
+- `provisioner.incloud.indosatooredoo.com`
+- `reports.incloud.indosatooredoo.com`
+- `salt.incloud.indosatooredoo.com`
+- `sentry.incloud.indosatooredoo.com`
+- `uat.eproc.indosatooredoo.com`
+- `uat.myinfo.indosatooredoo.com`
+- `updates.incloud.indosatooredoo.com`
+- `www.arenamusik.indosatooredoo.com`
+- `www.incloud.indosatooredoo.com`
+
+> [!tip] Subdomain populer: `123, 3g, 4g, 4gplus, address, admin, ads, amazon, amqp, api, apidev, apigw, apps, appslauncher, appsorientasi, archive, arena, asik, assets, atm, auth, autodiscover, b2bmonitoring, booking, bookingan, bro, careers, catalist-web, collab-edge, companyvisit, coverage, ctooffice, dev-fiori, digioffice, digital, digitaloffice, dnd, doctorno, dompetku, emagic1 …(+154)`
+
+## 🔙 Kembali
+
+- [[_Index|⬑ Indeks Lengkap]]
