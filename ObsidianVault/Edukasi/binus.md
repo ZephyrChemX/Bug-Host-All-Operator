@@ -1,0 +1,253 @@
+---
+title: "binus"
+sumber: "binus.txt"
+kategori: Edukasi
+jumlah-host: 223
+tags:
+  - bughost
+  - edukasi
+  - ac-id
+---
+
+# Binus
+
+> [!info] Kategori: [[_Index|Edukasi]] · Total host unik: **223**
+
+## 📌 Catatan Asli
+
+- New Scanning Bug telkomsel 2020
+- Created Boychongzen aka Xroot
+
+## 🐛 Daftar BugHost
+
+### <a id="ac-id"></a>`ac.id` (223)
+
+- `accounting.binus.ac.id`
+- `admission.binus.ac.id`
+- `admissions.binus.ac.id`
+- `alpha.binus.ac.id`
+- `alumni-day.binus.ac.id`
+- `animation.binus.ac.id`
+- `architecture.binus.ac.id`
+- `atlas.binus.ac.id`
+- `award.binus.ac.id`
+- `base.binus.ac.id`
+- `basedev.binus.ac.id`
+- `baseuat.binus.ac.id`
+- `bbs.binus.ac.id`
+- `bdsrc.binus.ac.id`
+- `bee-share.binus.ac.id`
+- `beta.binus.ac.id`
+- `bidc.binus.ac.id`
+- `binusmaya.binus.ac.id`
+- `binusmaya1.binus.ac.id`
+- `binusmaya2.binus.ac.id`
+- `bluejack.binus.ac.id`
+- `bm2.binus.ac.id`
+- `bm5dev.binus.ac.id`
+- `bmbandungdev.binus.ac.id`
+- `bmbandunguat.binus.ac.id`
+- `bmmalangdev.binus.ac.id`
+- `bmmalanguat.binus.ac.id`
+- `bnsd.binus.ac.id`
+- `bulc.binus.ac.id`
+- `bulcschool.binus.ac.id`
+- `business-law.binus.ac.id`
+- `ca.binus.ac.id`
+- `chinese.binus.ac.id`
+- `civil-eng.binus.ac.id`
+- `cms.binus.ac.id`
+- `cnap.binus.ac.id`
+- `comdev.binus.ac.id`
+- `communication.binus.ac.id`
+- `comp-eng.binus.ac.id`
+- `comp-sci.binus.ac.id`
+- `competition.binus.ac.id`
+- `conference.binus.ac.id`
+- `contentbi.binus.ac.id`
+- `cs.binus.ac.id`
+- `curriculum.binus.ac.id`
+- `dcs.binus.ac.id`
+- `dev.binus.ac.id`
+- `devbinusmaya.binus.ac.id`
+- `digital.binus.ac.id`
+- `dkv.binus.ac.id`
+- `dmd.binus.ac.id`
+- `drm.binus.ac.id`
+- `engineering.binus.ac.id`
+- `english.binus.ac.id`
+- `eprints.binus.ac.id`
+- `eprints2.binus.ac.id`
+- `event.binus.ac.id`
+- `executiveeducation.binus.ac.id`
+- `film.binus.ac.id`
+- `finance.binus.ac.id`
+- `foodtech.binus.ac.id`
+- `forum.binus.ac.id`
+- `gallery.binus.ac.id`
+- `global.binus.ac.id`
+- `graduate.binus.ac.id`
+- `hotel-management.binus.ac.id`
+- `https.binus.ac.id`
+- `humanities.binus.ac.id`
+- `ie.binus.ac.id`
+- `inherent.binus.ac.id`
+- `interior.binus.ac.id`
+- `international.binus.ac.id`
+- `io.binus.ac.id`
+- `ir.binus.ac.id`
+- `islab.binus.ac.id`
+- `iupstudent.binus.ac.id`
+- `japanese.binus.ac.id`
+- `jollybee.binus.ac.id`
+- `journal.binus.ac.id`
+- `jwc.binus.ac.id`
+- `kappa.binus.ac.id`
+- `laboratory.binus.ac.id`
+- `lc.binus.ac.id`
+- `lecturervacancy.binus.ac.id`
+- `library.binus.ac.id`
+- `lrc.binus.ac.id`
+- `magister.binus.ac.id`
+- `mail.binus.ac.id`
+- `majutanpabatas-onlinelearning.binus.ac.id`
+- `majutanpabatas.binus.ac.id`
+- `maksi.binus.ac.id`
+- `marcomm.binus.ac.id`
+- `meetup.binus.ac.id`
+- `mie.binus.ac.id`
+- `mik.binus.ac.id`
+- `mmsi.binus.ac.id`
+- `mrtg.binus.ac.id`
+- `msdnaa.binus.ac.id`
+- `msi.binus.ac.id`
+- `mti.binus.ac.id`
+- `mybase.binus.ac.id`
+- `nar.binus.ac.id`
+- `newbinusmaya.binus.ac.id`
+- `newcontent.binus.ac.id`
+- `newparent.binus.ac.id`
+- `ns1.binus.ac.id`
+- `ns2.binus.ac.id`
+- `office365.binus.ac.id`
+- `ol.binus.ac.id`
+- `omega.binus.ac.id`
+- `online.binus.ac.id`
+- `onlinelearning.binus.ac.id`
+- `onlinetrial.binus.ac.id`
+- `parent.binus.ac.id`
+- `pgsd.binus.ac.id`
+- `profile.binus.ac.id`
+- `psychology.binus.ac.id`
+- `qmc.binus.ac.id`
+- `rector.binus.ac.id`
+- `registrasi.binus.ac.id`
+- `repository.binus.ac.id`
+- `research-dashboard.binus.ac.id`
+- `research.binus.ac.id`
+- `s1forum.binus.ac.id`
+- `s2binusmaya.binus.ac.id`
+- `sac.binus.ac.id`
+- `sbm.binus.ac.id`
+- `scdc.binus.ac.id`
+- `scholar.binus.ac.id`
+- `sis.binus.ac.id`
+- `slcdev.binus.ac.id`
+- `smtp.binus.ac.id`
+- `socs.binus.ac.id`
+- `socs1.binus.ac.id`
+- `sod.binus.ac.id`
+- `store.binus.ac.id`
+- `storebeta.binus.ac.id`
+- `student-activity.binus.ac.id`
+- `student.binus.ac.id`
+- `tax.binus.ac.id`
+- `thesis.binus.ac.id`
+- `titans.binus.ac.id`
+- `tourism.binus.ac.id`
+- `tryout.binus.ac.id`
+- `video.binus.ac.id`
+- `web.binus.ac.id`
+- `wp.binus.ac.id`
+- `www2.binus.ac.id`
+- `zimbra.binus.ac.id`
+- `0101831052.profile.binus.ac.id`
+- `0101880540.profile.binus.ac.id`
+- `0101890087.profile.binus.ac.id`
+- `0101930572.profile.binus.ac.id`
+- `0102870083.profile.binus.ac.id`
+- `0102910732.profile.binus.ac.id`
+- `0102920117.profile.binus.ac.id`
+- `0102930557.profile.binus.ac.id`
+- `0104940213.profile.binus.ac.id`
+- `0300461556.profile.binus.ac.id`
+- `0300463965.profile.binus.ac.id`
+- `0331980030.profile.binus.ac.id`
+- `0332970024.profile.binus.ac.id`
+- `0500550512.profile.binus.ac.id`
+- `0500592181.profile.binus.ac.id`
+- `0600610765.profile.binus.ac.id`
+- `0600638681.profile.binus.ac.id`
+- `0700702054.profile.binus.ac.id`
+- `0700715706.profile.binus.ac.id`
+- `0700718462.profile.binus.ac.id`
+- `0900796352.profile.binus.ac.id`
+- `0900804455.profile.binus.ac.id`
+- `0900813195.profile.binus.ac.id`
+- `1000839283.profile.binus.ac.id`
+- `1000859594.profile.binus.ac.id`
+- `1000875080.profile.binus.ac.id`
+- `1100024935.profile.binus.ac.id`
+- `1200980375.profile.binus.ac.id`
+- `1301025783.profile.binus.ac.id`
+- `1501144004.profile.binus.ac.id`
+- `1701339730.profile.binus.ac.id`
+- `1701348905.profile.binus.ac.id`
+- `1801400303.profile.binus.ac.id`
+- `2201982025.profile.binus.ac.id`
+- `2201982043.profile.binus.ac.id`
+- `ami.apps.binus.ac.id`
+- `app.binusmaya.binus.ac.id`
+- `appledeveloperacademy.apps.binus.ac.id`
+- `apps.binusmaya.binus.ac.id`
+- `assetgallerystore.apps.binus.ac.id`
+- `bec.beta.binus.ac.id`
+- `blog.msdnaa.binus.ac.id`
+- `cdn.binusmaya.binus.ac.id`
+- `cdn2.binusmaya.binus.ac.id`
+- `content.jwc.binus.ac.id`
+- `department.wp.binus.ac.id`
+- `developeracademy.apps.binus.ac.id`
+- `exed.beta.binus.ac.id`
+- `graduate-admission.apps.binus.ac.id`
+- `graduation.apps.binus.ac.id`
+- `ic.international.binus.ac.id`
+- `inaugurasi.apps.binus.ac.id`
+- `industry.socs.binus.ac.id`
+- `internship.apps.binus.ac.id`
+- `labfacility.apps.binus.ac.id`
+- `laporbec.apps.binus.ac.id`
+- `m.library.binus.ac.id`
+- `mail.jwc.binus.ac.id`
+- `mail.student.binus.ac.id`
+- `masterprogram.bbs.binus.ac.id`
+- `moodledev.apps.binus.ac.id`
+- `portal.bluejack.binus.ac.id`
+- `portal.jwc.binus.ac.id`
+- `reporting.binusmaya.binus.ac.id`
+- `sisjkt.apps.binus.ac.id`
+- `virtualtour.apps.binus.ac.id`
+- `virtualtour2.apps.binus.ac.id`
+- `vtour.apps.binus.ac.id`
+- `www.library.binus.ac.id`
+- `www.online.binus.ac.id`
+- `mta.communication.apps.binus.ac.id`
+- `www.1100021284.profile.binus.ac.id`
+- `www.1501209225.profile.binus.ac.id`
+- `www.1701342196.profile.binus.ac.id`
+
+> [!tip] Subdomain populer: `0101831052, 0101880540, 0101890087, 0101930572, 0102870083, 0102910732, 0102920117, 0102930557, 0104940213, 0300461556, 0300463965, 0331980030, 0332970024, 0500550512, 0500592181, 0600610765, 0600638681, 0700702054, 0700715706, 0700718462, 0900796352, 0900804455, 0900813195, 1000839283, 1000859594, 1000875080, 1100024935, 1200980375, 1301025783, 1501144004, 1701339730, 1701348905, 1801400303, 2201982025, 2201982043, accounting, admission, admissions, alpha, alumni-day …(+176)`
+
+## 🔙 Kembali
+
+- [[_Index|⬑ Indeks Lengkap]]

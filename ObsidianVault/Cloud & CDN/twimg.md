@@ -1,0 +1,222 @@
+---
+title: "twimg"
+sumber: "twimg.txt"
+kategori: Cloud & CDN
+jumlah-host: 192
+tags:
+  - bughost
+  - cloud/cdn
+  - twimg-com
+---
+
+# Twimg
+
+> [!info] Kategori: [[_Index|Cloud & CDN]] · Total host unik: **192**
+
+## 📌 Catatan Asli
+
+- Scanning Bug twimg 2019
+- Creator @ Boychongzen aka Xroot
+
+## 🐛 Daftar BugHost
+
+### <a id="twimg-com"></a>`twimg.com` (192)
+
+- `a0.twimg.com`
+- `a1.twimg.com`
+- `a2.twimg.com`
+- `a3.twimg.com`
+- `a4.twimg.com`
+- `a5.twimg.com`
+- `abs-0.twimg.com`
+- `abs-zero.twimg.com`
+- `abs.twimg.com`
+- `admedia.twimg.com`
+- `amp.twimg.com`
+- `amp2.twimg.com`
+- `cd-eb1.twimg.com`
+- `crashlytics.twimg.com`
+- `dev.twimg.com`
+- `dnt.twimg.com`
+- `dtc-internal.twimg.com`
+- `ea.twimg.com`
+- `fastly-private-purge.twimg.com`
+- `fastly-public-purge.twimg.com`
+- `fastly-purge.twimg.com`
+- `g-o.twimg.com`
+- `g-staging.twimg.com`
+- `g.twimg.com`
+- `g2.twimg.com`
+- `gs.twimg.com`
+- `gu.twimg.com`
+- `hca.twimg.com`
+- `httpspbs.twimg.com`
+- `i3.twimg.com`
+- `image-proxy-origin.twimg.com`
+- `ipv6.twimg.com`
+- `jp.twimg.com`
+- `l.twimg.com`
+- `m.twimg.com`
+- `ma-0.twimg.com`
+- `ma.twimg.com`
+- `ma0.twimg.com`
+- `ma1.twimg.com`
+- `ma2.twimg.com`
+- `ma3.twimg.com`
+- `med1.twimg.com`
+- `mobile1.twimg.com`
+- `mobile2.twimg.com`
+- `mobile3.twimg.com`
+- `o-0.twimg.com`
+- `o-ta.twimg.com`
+- `o.twimg.com`
+- `oem.twimg.com`
+- `p-0.twimg.com`
+- `p-dev.twimg.com`
+- `p.twimg.com`
+- `pbs-0.twimg.com`
+- `pbs-ak.twimg.com`
+- `pbs-eb.twimg.com`
+- `pbs-ec.twimg.com`
+- `pbs-h1-ec.twimg.com`
+- `pbs-h1.twimg.com`
+- `pbs-h2-ec.twimg.com`
+- `pbs-h2.twimg.com`
+- `pbs-o.twimg.com`
+- `pbs-t-1.twimg.com`
+- `pbs-t-2.twimg.com`
+- `pbs-t-3.twimg.com`
+- `pbs-t-4.twimg.com`
+- `pbs-t-5.twimg.com`
+- `pbs-ta.twimg.com`
+- `pbs-zero.twimg.com`
+- `pbs.twimg.com`
+- `pr-ft.twimg.com`
+- `pr.twimg.com`
+- `r.twimg.com`
+- `s.twimg.com`
+- `sa.twimg.com`
+- `si0.twimg.com`
+- `si1.twimg.com`
+- `si2.twimg.com`
+- `si3.twimg.com`
+- `si4.twimg.com`
+- `si5.twimg.com`
+- `star.twimg.com`
+- `sydndication.twimg.com`
+- `syndication-o.twimg.com`
+- `syndication.twimg.com`
+- `tailfeather.twimg.com`
+- `test.twimg.com`
+- `ton-0.twimg.com`
+- `ton-ta.twimg.com`
+- `ton.twimg.com`
+- `ttc.twimg.com`
+- `tweet.twimg.com`
+- `twitter.twimg.com`
+- `v.twimg.com`
+- `video-0.twimg.com`
+- `video-ak.twimg.com`
+- `video-ec.twimg.com`
+- `video-h2.twimg.com`
+- `video-t-1.twimg.com`
+- `video-t-2.twimg.com`
+- `video-t-3.twimg.com`
+- `video-t-4.twimg.com`
+- `video-t-5.twimg.com`
+- `video.twimg.com`
+- `vmtc.twimg.com`
+- `widgets.twimg.com`
+- `wilcard.twimg.com`
+- `wildcard-eb.twimg.com`
+- `wildcard.twimg.com`
+- `yndication.twimg.com`
+- `zero.twimg.com`
+- `cdn.api.twimg.com`
+- `cdn.syndication.twimg.com`
+- `e.lv.twimg.com`
+- `eb.syndication.twimg.com`
+- `httpscdn.syndication.twimg.com`
+- `m.lv.twimg.com`
+- `p.lv.twimg.com`
+- `t.lv.twimg.com`
+- `www.ma.twimg.com`
+- `ec.e.lv.twimg.com`
+- `edge.cnames.video.twimg.com`
+- `f.e.lv.twimg.com`
+- `ft.e.lv.twimg.com`
+- `ll.e.lv.twimg.com`
+- `med1.m.lv.twimg.com`
+- `med2.m.lv.twimg.com`
+- `media-api.m.lv.twimg.com`
+- `p-ca-1.e.lv.twimg.com`
+- `p-du-1.e.lv.twimg.com`
+- `p-fr-1.e.lv.twimg.com`
+- `p-sg-1.e.lv.twimg.com`
+- `p-va-1.e.lv.twimg.com`
+- `t-ca-1.e.lv.twimg.com`
+- `us-east-1.m.lv.twimg.com`
+- `us-west-1.m.lv.twimg.com`
+- `us-west-2.m.lv.twimg.com`
+- `hlsads-akrc.us-east-1.m.lv.twimg.com`
+- `hlsads-akrc.us-west-2.m.lv.twimg.com`
+- `hlsads-l3rc.us-east-1.m.lv.twimg.com`
+- `hlsads-l3rc.us-west-2.m.lv.twimg.com`
+- `hlsads-llrc.us-east-1.m.lv.twimg.com`
+- `hlsads-llrc.us-west-2.m.lv.twimg.com`
+- `hlslive-akc.med1.m.lv.twimg.com`
+- `hlslive-akc.med2.m.lv.twimg.com`
+- `hlslive-akcg1.med2.m.lv.twimg.com`
+- `hlslive-akcg20.med1.m.lv.twimg.com`
+- `hlslive-akcg20.med2.m.lv.twimg.com`
+- `hlslive-akcg3.med1.m.lv.twimg.com`
+- `hlslive-akcg4.med1.m.lv.twimg.com`
+- `hlslive-akcg5.med1.m.lv.twimg.com`
+- `hlslive-akcg5.med2.m.lv.twimg.com`
+- `hlslive-l3c.med1.m.lv.twimg.com`
+- `hlslive-l3c.med2.m.lv.twimg.com`
+- `hlslive-l3cg1.med1.m.lv.twimg.com`
+- `hlslive-l3cg10.med1.m.lv.twimg.com`
+- `hlslive-l3cg13.med1.m.lv.twimg.com`
+- `hlslive-l3cg14.med1.m.lv.twimg.com`
+- `hlslive-l3cg20.med1.m.lv.twimg.com`
+- `hlslive-l3cg20.med2.m.lv.twimg.com`
+- `hlslive-l3cg3.med1.m.lv.twimg.com`
+- `hlslive-l3cg4.med1.m.lv.twimg.com`
+- `hlslive-l3cg5.med1.m.lv.twimg.com`
+- `hlslive-l3cg5.med2.m.lv.twimg.com`
+- `hlslive-llc.med1.m.lv.twimg.com`
+- `hlslive-llc.med2.m.lv.twimg.com`
+- `hlslive-llcg1.med1.m.lv.twimg.com`
+- `hlslive-llcg10.med1.m.lv.twimg.com`
+- `hlslive-llcg11.med1.m.lv.twimg.com`
+- `hlslive-llcg13.med1.m.lv.twimg.com`
+- `hlslive-llcg14.med1.m.lv.twimg.com`
+- `hlslive-llcg3.med1.m.lv.twimg.com`
+- `hlslive-llcg4.med1.m.lv.twimg.com`
+- `hlslive-llcg5.med1.m.lv.twimg.com`
+- `hlslive-llcg5.med2.m.lv.twimg.com`
+- `med1.qa.m.lv.twimg.com`
+- `med2.qa.m.lv.twimg.com`
+- `p-ca-1.ec.e.lv.twimg.com`
+- `p-ca-1.ft.e.lv.twimg.com`
+- `p-du-1.ft.e.lv.twimg.com`
+- `p-fr-1.ft.e.lv.twimg.com`
+- `p-sel-1.ft.e.lv.twimg.com`
+- `p-sg-1.ft.e.lv.twimg.com`
+- `p-syd-1.ft.e.lv.twimg.com`
+- `p-tyo-1.ft.e.lv.twimg.com`
+- `p-va-1.ec.e.lv.twimg.com`
+- `p-va-1.ft.e.lv.twimg.com`
+- `t-ca-1.ft.e.lv.twimg.com`
+- `us-east-1.qa.m.lv.twimg.com`
+- `us-west-1.qa.m.lv.twimg.com`
+- `us-west-2.qa.m.lv.twimg.com`
+- `us-west.2-qa.m.lv.twimg.com`
+- `us-west.2.qa.m.lv.twimg.com`
+
+> [!tip] Subdomain populer: `a0, a1, a2, a3, a4, a5, abs, abs-0, abs-zero, admedia, amp, amp2, cd-eb1, cdn, crashlytics, dev, dnt, dtc-internal, e, ea, eb, ec, edge, f, fastly-private-purge, fastly-public-purge, fastly-purge, ft, g, g-o, g-staging, g2, gs, gu, hca, hlsads-akrc, hlsads-l3rc, hlsads-llrc, hlslive-akc, hlslive-akcg1 …(+123)`
+
+## 🔙 Kembali
+
+- [[_Index|⬑ Indeks Lengkap]]

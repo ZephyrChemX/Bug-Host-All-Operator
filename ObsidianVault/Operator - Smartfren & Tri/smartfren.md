@@ -1,0 +1,242 @@
+---
+title: "smartfren"
+sumber: "smartfren.txt"
+kategori: Operator - Smartfren & Tri
+jumlah-host: 212
+tags:
+  - bughost
+  - operator/smartfren/tri
+  - smartfren-com
+---
+
+# Smartfren
+
+> [!info] Kategori: [[_Index|Operator - Smartfren & Tri]] · Total host unik: **212**
+
+## 📌 Catatan Asli
+
+- Scanning Bug Smartfren 2020
+- Created By Boychongzen aka Xroot
+
+## 🐛 Daftar BugHost
+
+### <a id="smartfren-com"></a>`smartfren.com` (212)
+
+- `1.smartfren.com`
+- `4g.smartfren.com`
+- `access.smartfren.com`
+- `ams-1-sby.smartfren.com`
+- `ams-2-jkt.smartfren.com`
+- `ams-2-sby.smartfren.com`
+- `appsrv.smartfren.com`
+- `attendance.smartfren.com`
+- `autodiscover.smartfren.com`
+- `backup.smartfren.com`
+- `bbm007.smartfren.com`
+- `bbmcall01.smartfren.com`
+- `bds-admin.smartfren.com`
+- `bds-tb.smartfren.com`
+- `bds.smartfren.com`
+- `bpm.smartfren.com`
+- `canopy.smartfren.com`
+- `ccare.smartfren.com`
+- `cldmobilelearning.smartfren.com`
+- `clm.smartfren.com`
+- `cloud.smartfren.com`
+- `cloudtalk.smartfren.com`
+- `cms.smartfren.com`
+- `confluence.smartfren.com`
+- `contactus.smartfren.com`
+- `custinfo.smartfren.com`
+- `customercare.smartfren.com`
+- `data.smartfren.com`
+- `desktop-management.smartfren.com`
+- `dialin.smartfren.com`
+- `e-smart-i.smartfren.com`
+- `e-supplier.smartfren.com`
+- `easytalk2.smartfren.com`
+- `elearning.smartfren.com`
+- `eload-drc.smartfren.com`
+- `eload.smartfren.com`
+- `email-gw-custcare.smartfren.com`
+- `esim.smartfren.com`
+- `exch-cas01.smartfren.com`
+- `exch-cas02.smartfren.com`
+- `exch-mail01.smartfren.com`
+- `exch-mail02.smartfren.com`
+- `fddkim.smartfren.com`
+- `fiori.smartfren.com`
+- `firmwareandro.smartfren.com`
+- `foresight.smartfren.com`
+- `foresightmaster01prd.smartfren.com`
+- `foresightstaging.smartfren.com`
+- `fota-admin.smartfren.com`
+- `fota-api.smartfren.com`
+- `fota-asset.smartfren.com`
+- `fota-test.smartfren.com`
+- `gallery-stg-web.smartfren.com`
+- `gitlab.smartfren.com`
+- `hpreward.smartfren.com`
+- `imsva.smartfren.com`
+- `infolayanan.smartfren.com`
+- `insajktm001.smartfren.com`
+- `internetsehat.smartfren.com`
+- `jira.smartfren.com`
+- `jitsi.smartfren.com`
+- `jkt-email-gw01.smartfren.com`
+- `jkt-email-gw02.smartfren.com`
+- `jkt-iwsva01.smartfren.com`
+- `jkt-proxy02.smartfren.com`
+- `jkt1-speedtest.smartfren.com`
+- `jkt2-speedtest.smartfren.com`
+- `jkt3-speedtest.smartfren.com`
+- `ksmg.smartfren.com`
+- `layan-antar.smartfren.com`
+- `learning.smartfren.com`
+- `letsmeet.smartfren.com`
+- `life.smartfren.com`
+- `livechat.smartfren.com`
+- `lms.smartfren.com`
+- `loyalty.smartfren.com`
+- `lyncdiscover.smartfren.com`
+- `m.smartfren.com`
+- `mail.smartfren.com`
+- `mantra.smartfren.com`
+- `mattermost.smartfren.com`
+- `mcomm-ops.smartfren.com`
+- `meet.smartfren.com`
+- `midnight.smartfren.com`
+- `mobile-queueing.smartfren.com`
+- `mobile.smartfren.com`
+- `mobiledata.smartfren.com`
+- `mobilepay.smartfren.com`
+- `monitorcluster.smartfren.com`
+- `mpay.smartfren.com`
+- `mtrass.smartfren.com`
+- `my.smartfren.com`
+- `mycash.smartfren.com`
+- `myhr.smartfren.com`
+- `myhrqa.smartfren.com`
+- `netvelocity.smartfren.com`
+- `ns1.smartfren.com`
+- `ns2.smartfren.com`
+- `ns3.smartfren.com`
+- `octo.smartfren.com`
+- `oms.smartfren.com`
+- `online-reg.smartfren.com`
+- `optimis.smartfren.com`
+- `order-pristine.smartfren.com`
+- `oss.smartfren.com`
+- `ossmail-srv.smartfren.com`
+- `partner.smartfren.com`
+- `pascabayar-gallery.smartfren.com`
+- `pascabayar.smartfren.com`
+- `pay.smartfren.com`
+- `payment-gw.smartfren.com`
+- `perfectpair.smartfren.com`
+- `pop.smartfren.com`
+- `pop2.smartfren.com`
+- `prd-mysf-api-gw.smartfren.com`
+- `preorder.smartfren.com`
+- `provisioning.smartfren.com`
+- `proxy-fota-api.smartfren.com`
+- `pub-av02.smartfren.com`
+- `rafmsmaster01prd.smartfren.com`
+- `rbtapp.smartfren.com`
+- `recruitment.smartfren.com`
+- `rejeki.smartfren.com`
+- `relay.smartfren.com`
+- `repairtracking.smartfren.com`
+- `reporteload.smartfren.com`
+- `reva.smartfren.com`
+- `revadev.smartfren.com`
+- `rewards.smartfren.com`
+- `rgfytfrdu.smartfren.com`
+- `sams.smartfren.com`
+- `sasis.smartfren.com`
+- `sbcjkt001.smartfren.com`
+- `sby1-speedtest.smartfren.com`
+- `sby2-speedtest.smartfren.com`
+- `scm.smartfren.com`
+- `scmportal.smartfren.com`
+- `securelogin.smartfren.com`
+- `selfcare.smartfren.com`
+- `sfc.smartfren.com`
+- `sicantik.smartfren.com`
+- `sims.smartfren.com`
+- `sip.smartfren.com`
+- `siteforge.smartfren.com`
+- `siteforgestaging.smartfren.com`
+- `skypewebext.smartfren.com`
+- `smartcall.smartfren.com`
+- `smartfrenclub.smartfren.com`
+- `smartgames.smartfren.com`
+- `smartone.smartfren.com`
+- `smarttone.smartfren.com`
+- `smartvoucher.smartfren.com`
+- `smartworld.smartfren.com`
+- `sms.smartfren.com`
+- `smtp02.smartfren.com`
+- `smtp2.smartfren.com`
+- `sndtest3.smartfren.com`
+- `sobat.smartfren.com`
+- `solution.smartfren.com`
+- `solutions.smartfren.com`
+- `sp-api.smartfren.com`
+- `sp-stg-web.smartfren.com`
+- `sp-stg1-web.smartfren.com`
+- `sp-web.smartfren.com`
+- `spots.smartfren.com`
+- `sris.smartfren.com`
+- `srisintegration.smartfren.com`
+- `stg-loyalty.smartfren.com`
+- `stg-mysf-api-gw.smartfren.com`
+- `store.smartfren.com`
+- `sts.smartfren.com`
+- `stsreport.smartfren.com`
+- `ststraining.smartfren.com`
+- `tams.smartfren.com`
+- `test.smartfren.com`
+- `thingspark.smartfren.com`
+- `tms.smartfren.com`
+- `trainingsasis.smartfren.com`
+- `tzuchi.smartfren.com`
+- `uangku-dev.smartfren.com`
+- `uangku-staging.smartfren.com`
+- `uangku.smartfren.com`
+- `uat-loyalty.smartfren.com`
+- `vconf.smartfren.com`
+- `vicom.smartfren.com`
+- `video.smartfren.com`
+- `vpn-office.smartfren.com`
+- `vpn-office1.smartfren.com`
+- `vpn-office2.smartfren.com`
+- `vpn-officesby.smartfren.com`
+- `wa.smartfren.com`
+- `web2sms.smartfren.com`
+- `webmail.smartfren.com`
+- `webmail2.smartfren.com`
+- `webmail3.smartfren.com`
+- `websvc.smartfren.com`
+- `workforce.smartfren.com`
+- `www.smartfren.com`
+- `zmail.smartfren.com`
+- `zmail1.smartfren.com`
+- `zmail2.smartfren.com`
+- `zmail3.smartfren.com`
+- `zmail4.smartfren.com`
+- `zmail5.smartfren.com`
+- `zmail6.smartfren.com`
+- `zproxy-01.smartfren.com`
+- `zproxy-02.smartfren.com`
+- `zproxy-03.smartfren.com`
+- `zproxy.smartfren.com`
+- `zsmart.smartfren.com`
+- `zsmtp-01.smartfren.com`
+- `zsmtp-02.smartfren.com`
+
+> [!tip] Subdomain populer: `1, 4g, access, ams-1-sby, ams-2-jkt, ams-2-sby, appsrv, attendance, autodiscover, backup, bbm007, bbmcall01, bds, bds-admin, bds-tb, bpm, canopy, ccare, cldmobilelearning, clm, cloud, cloudtalk, cms, confluence, contactus, custinfo, customercare, data, desktop-management, dialin, e-smart-i, e-supplier, easytalk2, elearning, eload, eload-drc, email-gw-custcare, esim, exch-cas01, exch-cas02 …(+172)`
+
+## 🔙 Kembali
+
+- [[_Index|⬑ Indeks Lengkap]]
